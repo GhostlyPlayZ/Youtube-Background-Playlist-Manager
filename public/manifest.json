@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Background Playlist Manager",
+  "version": "1.0.0",
+  "description": "Manage youtube background",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "YouTube Background Playlist Manager"
+  }
+}
