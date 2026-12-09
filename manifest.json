@@ -1,9 +1,0 @@
-{
-  "manifest_version": 3,
-  "name": "Youtube Background Extension",
-  "version": "1.0",
-  "description": "Youtube Background Extension",
-  "action": {
-    "default_popup": "popup.html"
-  }
-}
