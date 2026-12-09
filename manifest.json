@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Youtube Background Extension",
+  "version": "1.0",
+  "description": "Extension kiểm tra kết nối",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
