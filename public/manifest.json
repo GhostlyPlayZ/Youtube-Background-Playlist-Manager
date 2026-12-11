@@ -3,11 +3,25 @@
   "name": "YouTube Background Playlist Manager",
   "version": "1.0.0",
   "description": "Manage youtube background",
+  "permissions": ["activeTab", "scripting"],
   "action": {
     "default_title": "YouTube Background Playlist Manager"
   },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+Y"
+      },
+      "description": "Mở/Đóng cửa sổ nổi YouTube Background Playlist Manager"
+    }
+  },
   "background": {
-    "service_worker": "background.js",
-    "type": "module"
-  }
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["index.html", "assets/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
 }
